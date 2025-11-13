@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página</title>
+    <style>
+        /* Estilos globales */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            color: #333;
+        }
+
+        header {
+            background-color: rgba(255, 255, 255, 0.8);
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        section h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        section p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(255,255,255,0.8);
+            box-shadow: 0 -4px 6px rgba(0,0,0,0.1);
+            font-size: 0.9rem;
+            color: #444;
+        }
+
+        /* Botón bonito */
+        .btn {
+            display: inline-block;
+            background-color: #6C63FF;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #574fcf;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bienvenido a Mi Página</h1>
+        <p>Una web simple, moderna y elegante hecha en HTML y CSS</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Sobre mí</h2>
+            <p>Hola, soy un apasionado del diseño web y me encanta crear interfaces bonitas y funcionales. Esta página es un ejemplo de cómo HTML y CSS pueden combinarse para generar un diseño limpio y atractivo.</p>
+            <a href="#contacto" class="btn">Contáctame</a>
+        </section>
+
+        <section>
+            <h2>Mis Proyectos</h2>
+            <p>He trabajado en varios proyectos de desarrollo web, desde pequeñas páginas personales hasta aplicaciones más complejas. Cada proyecto refleja creatividad, simplicidad y funcionalidad.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Si quieres hablar conmigo o colaborar en un proyecto, no dudes en escribirme. Estoy abierto a nuevas ideas y oportunidades de aprendizaje.</p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Mi Página. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
